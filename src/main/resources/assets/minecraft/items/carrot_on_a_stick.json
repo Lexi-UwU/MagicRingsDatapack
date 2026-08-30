@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_data",
+    "predicate": "custom_data.effect=regen",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "stardust:item/regen_ring"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/carrot_on_a_stick"
+    }
+  }
+}

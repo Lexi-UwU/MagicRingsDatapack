@@ -1,0 +1,96 @@
+{
+  "mod_elements": [
+    {
+      "name": "Setup",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setup",
+      "metadata": {
+        "files": [
+          "src/main/data/stardust/function/setup.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "Tick",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tick",
+      "metadata": {
+        "files": [
+          "src/main/data/stardust/function/tick.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "GiveRegen",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_regen",
+      "metadata": {
+        "files": [
+          "src/main/data/stardust/function/give_regen.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "GiveLuck",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_luck",
+      "metadata": {
+        "files": [
+          "src/main/data/stardust/function/give_luck.mcfunction"
+        ]
+      }
+    },
+    {
+      "name": "GoldenRingRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "golden_ring_recipe",
+      "metadata": {
+        "files": [
+          "src/main/data/stardust/recipe/golden_ring_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "stardust",
+    "modName": "Stardust",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "datapack-26.1.x",
+    "modElementsPackage": "net.mcreator.stardust"
+  },
+  "mcreatorVersion": 202600233218
+}

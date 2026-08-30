@@ -1,0 +1,45 @@
+tasks.register('build', Zip.class) {
+    // 1. Assets folder (contents of assets/)
+    from('src/main/resources/assets') {
+        into 'assets'
+    }
+    
+    // 2. Data folder (contents of data/)
+    from('src/main/data') {
+        into 'data'
+    }
+    
+    // 3. --- FIX: Explicitly add pack.mcmeta to the root of the zip ---
+    from('src/main/pack.mcmeta') {
+        into '' // 'into ""' places it in the root of the archive
+    }
+    
+    archiveFileName = 'export.zip'
+    destinationDirectory = file('build/export/')
+}
+
+tasks.register('syncDataPack', Copy) {
+    from('build/export/export.zip')
+    into("run/datapacks/")
+    dependsOn 'build'
+}
+
+tasks.register('syncResourcePack', Copy) {
+    from('src/main/resources') {
+        include '**/*'
+    }
+    from('src/main/pack.mcmeta') {
+        // Leave empty string to place it directly in the root of the resource pack folder
+        into '' 
+    }
+    into("run/resourcepacks/mcreator_generated_resources/assets/minecraft/")
+}
+
+project(':packloader') {
+    afterEvaluate {
+        tasks.named('runClient') {
+            dependsOn(rootProject.tasks.named('syncDataPack'))
+            dependsOn(rootProject.tasks.named('syncResourcePack'))
+        }
+    }
+}

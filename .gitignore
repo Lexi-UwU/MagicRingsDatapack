@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# MCreator
+run/
+gradlew
+gradlew.bat
+gradle.properties
+mcreator.gradle
+packloader/
+example_pack/
+
+# IDEs & Editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS Files
+.DS_Store
+Thumbs.db

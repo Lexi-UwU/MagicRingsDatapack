@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+
+  },
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+		"minecraft:item_name":"Golden ring",
+		"minecraft:custom_data": {
+        	"effect": "none"
+      	}
+    }
+    }
+  }

@@ -1,0 +1,9 @@
+{
+  "_fv": 89,
+  "_type": "function",
+  "definition": {
+    "code": "scoreboard objectives add rightclick minecraft.used:minecraft.carrot_on_a_stick\nscoreboard objectives add effectCooldown dummy \n\nscoreboard objectives add effectSeconds dummy\n\n\nscoreboard players set @a effectCooldown 0",
+    "name": "setup",
+    "namespace": "mod"
+  }
+}
